@@ -20,6 +20,7 @@ public:
 
 	void drawPoint(int x, int y, const RGBA &rgb);
 	void drawLine(int x0, int y0, int x1, int y1, const RGBA &rgb);
+	void drawLine(iVec2 pt1, iVec2 pt2, RGBA rgba);
 	void clear();
 
 private:
