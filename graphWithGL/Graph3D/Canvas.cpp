@@ -55,7 +55,7 @@ void Canvas::clear()
 	memset(_buff, 0, _w * _h * sizeof(RGBA));
 }
 
-void Canvas::drawLine(iVec2 pt1, iVec2 pt2, RGBA rgba)
+void Canvas::drawLine(IVec2 pt1, IVec2 pt2, RGBA rgba)
 {
 	// [0]
 	int deltaX = std::abs(pt2._x - pt1._x);
@@ -84,7 +84,6 @@ void Canvas::drawLine(iVec2 pt1, iVec2 pt2, RGBA rgba)
 
 	int P = deltaY * 2 - deltaX;
 	for (int i = 0; i < allStep; ++i) {
-
 		if (P >= 0) {
 			if (isXdict) {
 				curY += stepY;

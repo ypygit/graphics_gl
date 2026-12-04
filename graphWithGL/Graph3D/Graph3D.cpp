@@ -212,7 +212,7 @@ VOID RenderFrame()
         for (int x = 200; x < 400; ++x)
             g_pCanvas->drawPoint(x, y, rgba);
 
-    g_pCanvas->drawLine(ns_gl::iVec2(300, 310), ns_gl::iVec2(550, 520), rgba);
+    g_pCanvas->drawLine(ns_gl::IVec2(550, 520), ns_gl::IVec2(300, 310), rgba);
     g_pCanvas->drawLine(550, 540, 300, 330, rgba);
 
     BitBlt(g_hdcScreen, 0, 0, g_wndW, g_wndH,
